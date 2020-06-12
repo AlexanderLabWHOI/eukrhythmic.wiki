@@ -1,4 +1,4 @@
-Welcoming to the Wiki for `*euk*rhythmic`, a metatranscriptomics analysis pipeline that enables users to run 
+Welcoming to the Wiki for _`euk`_`rhythmic`, a metatranscriptomics analysis pipeline that enables users to run 
 
 - Trimming
 - Quality statistics
